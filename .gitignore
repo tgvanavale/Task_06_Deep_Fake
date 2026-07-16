@@ -1,0 +1,35 @@
+# .gitignore for Task_06_Deep_Fake
+
+# Large binary media files — store locally, reference by filename in README
+# Uncomment the lines below if you want to exclude them from git tracking
+# *.mp3
+# *.mp4
+# *.wav
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (for any open-source TTS experiments)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Jupyter notebooks (if used for analysis)
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.temp
